@@ -1941,3 +1941,13 @@ body{background:var(--paper);color:var(--ink)}
 .menu-toggle i{display:block;width:17px;height:1px;background:var(--brown-dark);transition:transform .25s}
 .menu-toggle[aria-expanded="true"] i:first-child{transform:translateY(3.5px) rotate(45deg)}
 .menu-toggle[aria-expanded="true"] i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+
+
+/* Silverlink wordmark: a restrained typographic S, not a generated-looking symbol. */
+.brand-mark{display:grid;width:44px;height:48px;place-items:center;color:var(--brown);font-family:"Bodoni MT","Didot","Times New Roman",serif;font-size:48px;font-style:italic;font-weight:400;letter-spacing:-.12em;line-height:1;transform:translate(-2px,-2px)}
+.brand--footer .brand-mark{color:#e7d9c8}
+.faq-section .faq-grid{align-items:start}
+.faq-section .faq-grid>div:first-child h2{max-width:420px;margin:0;font-family:var(--font-display);font-size:clamp(36px,4vw,54px);font-weight:600;letter-spacing:-.065em;line-height:1.05}
+.faq-section .faq-grid>div:first-child h2 em{color:var(--brown-mid);font-style:normal}
+.faq-section .section-aside{margin-top:22px}
+@media(max-width:780px){.faq-section .faq-grid{grid-template-columns:1fr;gap:25px}}
